@@ -1,0 +1,5 @@
+feedparser
+requests
+groq
+schedule
+pytz
